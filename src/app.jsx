@@ -9,8 +9,7 @@ import {
 } from 'lucide-react';
 import './style.css';
 
-const API_URL = 'http://localhost:5050';
-
+const API_URL = https://jugadu-junction.onrender.com
 const destinations = [
   { name: 'Manali', state: 'Himachal Pradesh', tag: 'Mountains', days: '4–5 days', price: '₹8,500', icon: Mountain, tone: 'mountain' },
   { name: 'Goa', state: 'Goa', tag: 'Beaches', days: '3–4 days', price: '₹7,000', icon: Waves, tone: 'beach' },
